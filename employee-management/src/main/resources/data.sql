@@ -1,0 +1,1 @@
+-- Sample seed data for departments and employees\nINSERT INTO departments (id, name, creation_date) VALUES (1, 'Engineering', '2015-01-01');

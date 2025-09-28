@@ -1,0 +1,1 @@
+# Employee Management System\nRun with `mvn spring-boot:run`.\nSee detailed code comments in source files.\n
